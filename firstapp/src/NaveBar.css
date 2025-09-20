@@ -1,0 +1,21 @@
+.naveCont{
+    width: 98%;
+    display: flex;
+    gap: 25px;
+    padding: 1%;
+    background: aquamarine;
+    border-radius: 5px;
+
+}
+
+.naveItem{
+    font-size: 20px;
+    font-weight:600;
+    color: #5e5656;
+}
+
+.naveItem:hover{
+    cursor: pointer;
+    background: #5e5656;
+    color: #fff;
+}

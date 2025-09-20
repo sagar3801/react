@@ -1,0 +1,193 @@
+.tableCont {
+    width: 98vw;
+
+    overflow: hidden;
+    overflow-y: auto;
+    padding: 20px;
+}
+
+
+.searchCont {
+    text-align: right !important;
+    margin-top: 20px;
+}
+
+.addBtn {
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-right: 13px;
+}
+
+.addBtn:hover {
+    cursor: pointer;
+    box-shadow: 0px 0px 14px 1px #c1c0c9;
+    background-color: rgb(6, 6, 131);
+}
+
+.search {
+    outline: none;
+    border-radius: 5px;
+    padding: 8px;
+    width: 250px;
+    border-width: thin;
+}
+
+.tableContainer {
+    height: 40vh;
+}
+
+
+
+table {
+    font-family: arial, sans-serif;
+    border-collapse: collapse;
+    width: 100%;
+
+
+}
+
+th {
+    background-color: #728283;
+}
+
+td,
+th {
+    border: 1px solid #dddddd;
+    text-align: left;
+    padding: 8px;
+}
+
+tr:nth-child(even) {
+    background-color: #dddddd;
+}
+
+
+.addBtn:hover {
+    background-color: #0056b3;
+}
+
+.tableRow th {
+    background: #00c6ff;
+    /* blue gradient */
+    color: white;
+    font-size: 16px;
+    font-weight: bold;
+    text-align: center;
+    padding: 10px;
+    border: 1px solid #ddd;
+}
+
+.button {
+    background: linear-gradient(90deg, #0077ff, #00c6ff);
+    /* blue gradient */
+    color: white;
+}
+
+.empform {
+    border: 1px solid #ccc;
+    padding: 1%;
+    border-radius: 5px;
+
+}
+
+.head {
+    width: 91%;
+    padding: 1rem 2rem;
+    align-items: center;
+    text-align: center;
+    font: 600 1.2rem/1.5 sans-serif;
+    letter-spacing: 0.5px;
+    color: #fff;
+    background: linear-gradient(90deg, #0077ff, #0056b3);
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.formfealds {
+    margin-top: 10px;
+}
+
+.formHead {
+    width: 98%;
+    padding: 1%;
+    background-color: #66d5dd;
+    color: #fff;
+    font-weight: 600;
+    font-size: 24px;
+    border-radius: 5px;
+}
+
+.btnContainer {
+    display: flex;
+    gap: 10px;
+    margin-top: 20px;
+
+}
+
+.btnSubmit {
+    width: 100px;
+    background-color: #00c6ff;
+}
+
+.btnReset {
+    width: 100px;
+    background-color: #fc8b21;
+}
+
+.btnCenecel {
+    width: 100px;
+    background-color: #f52d2d;
+}
+
+.actionBtnContainer {
+    display: flex;
+    gap: 5px;
+    align-items: center;
+    justify-content: center;
+}
+
+.actionBtnContainer button {
+    border: none;
+    border-radius: 5px;
+    padding: 5px;
+    width: 46px;
+    color: #fff;
+
+}
+
+.btnView {
+    background: #17c2ec;
+}
+
+.btnUpdate {
+    background: #e0ba0e;
+}
+
+.btnDelete {
+    background: #eb242e;
+}
+
+.css-1wnsr1i{
+    min-width: 600px !important;
+    border: none !important;
+    border-radius: 4px;
+    box-shadow: 0px 0px 26px 2px #ccc;
+    background: #f1ecec;
+}
+.modalTitle {
+    background: #1976d2;
+    color: #fff;
+    padding: 8px;
+    border-radius: 4px;
+    text-align: center;
+}
+.viewHeadText{
+    color: #9b9e90;
+    font-weight: 600;
+}
